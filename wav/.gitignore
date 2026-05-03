@@ -1,0 +1,8 @@
+# Ignora todos los audios wav
+*.wav
+
+# No ignores este .gitignore
+!.gitignore
+
+# No ignores el .gitkeep
+!.gitkeep
